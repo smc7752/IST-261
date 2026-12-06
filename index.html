@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sean Carpenter | Portfolio</title>
+    <meta name="description" content="Sean Carpenter — Penn State Enterprise Technology Integration student, IT support experience, and web development projects.">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <a class="skip-link" href="#main-content">Skip to content</a>
+    <div id="portfolio-content">
+    <!-- Header Section -->
+    <header>
+        <p class="eyebrow">Penn State · Student portfolio</p>
+        <h1>Sean Carpenter</h1>
+        <h2>Enterprise Technology Integration</h2>
+        <p>Long Valley, NJ</p>
+        <div class="header-actions no-pdf">
+            <button type="button" id="download-pdf">Download PDF</button>
+            <button type="button" id="theme-toggle" aria-pressed="false">Dark mode</button>
+        </div>
+        <p id="pdf-status" class="status no-pdf" role="status"></p>
+    </header>
+
+    <nav aria-label="Main navigation" class="no-pdf">
+        <a href="#about">About</a><a href="#experience">Experience</a>
+        <a href="#skills">Skills</a><a href="#projects">Projects</a><a href="#contact">Contact</a>
+    </nav>
+    <main id="main-content">
+    <!-- About Me Section -->
+    <section class="about-section" id="about">
+        <h2 class="section-title">Hey, I'm Sean Carpenter</h2>
+        <div class="about-content">
+            <img src="IMG_6604.jpg" alt="Sean Carpenter" class="profile-pic">
+            <div class="about-text">
+                <p>I’m Sean Carpenter, an Enterprise Technology Integration student at Penn State with experience in IT support and web development.</p>
+                <p>During my internship at Peapack Private Bank & Trust, I supported employees with technology issues and worked on an AI assistant for IT support requests.</p>
+                <p>Outside of class, I serve as Technology Chair for the Penn State Blue Band and enjoy performing music.</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="experience" class="content-section">
+        <p class="eyebrow">Learning through experience</p>
+        <h2 class="section-title">Experience &amp; Leadership</h2>
+        <div class="card-grid">
+            <article class="card">
+                <p class="card-label">Information Technology Intern</p>
+                <h3>Peapack Private Bank &amp; Trust</h3>
+                <p>Supported employees with technology issues and worked on an AI assistant for IT support requests.</p>
+                <details><summary>More about my role</summary>
+                    <p>I helped organize support knowledge and refine the assistant's instructions so it could provide more useful first-contact guidance. This work connected technical problem-solving with employee communication.</p>
+                </details>
+            </article>
+            <article class="card">
+                <p class="card-label">Technology Chair · Clarinet</p>
+                <h3>Penn State Blue Band</h3>
+                <p>I serve as Technology Chair on the Blue Band officer board and perform as a clarinet player.</p>
+                <details><summary>More about my involvement</summary>
+                    <p>Being part of the Blue Band gives me opportunities to contribute to a team, communicate with other members, and combine my interests in technology and music.</p>
+                </details>
+            </article>
+        </div>
+    </section>
+
+    <section id="skills" class="content-section alternate">
+        <p class="eyebrow">Tools I have worked with</p>
+        <h2 class="section-title">Skills</h2>
+        <p>Skills developed through coursework, projects, and IT support experience.</p>
+        <div class="filter-buttons no-pdf" role="group" aria-label="Filter skills">
+            <button type="button" data-filter="all" aria-pressed="true">All</button>
+            <button type="button" data-filter="web" aria-pressed="false">Web development</button>
+            <button type="button" data-filter="programming" aria-pressed="false">Programming</button>
+            <button type="button" data-filter="support" aria-pressed="false">IT &amp; collaboration</button>
+        </div>
+        <ul class="skill-grid">
+            <li data-category="web"><strong>HTML &amp; CSS</strong><span>Page structure, styling, responsive layouts</span></li>
+            <li data-category="web"><strong>JavaScript</strong><span>Events, validation, interactive pages</span></li>
+            <li data-category="web"><strong>React</strong><span>Components, state, interactive coursework</span></li>
+            <li data-category="programming"><strong>Python &amp; Java</strong><span>Programming and object-oriented concepts</span></li>
+            <li data-category="support"><strong>IT support</strong><span>Troubleshooting and employee assistance</span></li>
+            <li data-category="support"><strong>Communication</strong><span>Teamwork, documentation, explaining technology</span></li>
+        </ul>
+        <p id="skill-status" class="sr-only" role="status"></p>
+    </section>
+
+    <section id="projects" class="content-section">
+        <p class="eyebrow">Applying what I learn</p>
+        <h2 class="section-title">Projects</h2>
+        <div class="card-grid projects-grid">
+            <article class="card">
+                <p class="card-label">Internship · AI &amp; IT support</p>
+                <h3>IT Support Assistant</h3>
+                <p>Worked on a first-contact assistant that used curated support knowledge to help with employee IT questions.</p>
+                <details><summary>Project details</summary><p>I organized knowledge-base content and refined prompts to reduce unsupported answers. The project helped me learn how the quality of source information affects an AI assistant's responses.</p></details>
+            </article>
+            <article class="card">
+                <p class="card-label">IST 256 · HTML, CSS &amp; JavaScript</p>
+                <h3>Personal Portfolio</h3>
+                <p>Customized a starter website with my background, a navy-and-white theme, and interactive features.</p>
+                <details><summary>Project details</summary><p>I used ChatGPT to help draft content, explain code, and build features including skill filters, a theme toggle, form validation, and PDF export.</p></details>
+            </article>
+        </div>
+    </section>
+
+    <!-- Connect with Me Section -->
+    <section class="links-section" id="connect">
+        <h2>Connect with Me</h2>
+        <div class="links-container">
+            <div class="link-item">
+                <a aria-label="Sean Carpenter on LinkedIn (opens in a new tab)" href="https://www.linkedin.com/in/sean-carpenter-a69a8b2b0/" target="_blank" rel="noopener noreferrer">
+                <img src="https://cdn-icons-png.flaticon.com/512/174/174857.png" alt="LinkedIn" class="circle-image"> </a>
+                <p>LinkedIn</p>
+            </div>
+            <div class="link-item">
+                <a aria-label="Sean Carpenter on GitHub (opens in a new tab)" href="https://github.com/smc7752" target="_blank" rel="noopener noreferrer">
+               <img src="https://cdn-icons-png.flaticon.com/512/25/25231.png" alt="GitHub" class="circle-image"></a>
+                <p>GitHub</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact" class="content-section no-pdf">
+        <p class="eyebrow">Get in touch</p>
+        <h2 class="section-title">Contact</h2>
+        <p>Connect with me on LinkedIn. The form below demonstrates input validation.</p>
+        <form id="contact-form" novalidate>
+            <div class="form-grid">
+                <div><label for="contact-name">Name</label><input id="contact-name" name="name" autocomplete="name" required aria-describedby="name-error"><span class="field-error" id="name-error"></span></div>
+                <div><label for="contact-email">Email</label><input id="contact-email" name="email" type="email" autocomplete="email" required aria-describedby="email-error"><span class="field-error" id="email-error"></span></div>
+            </div>
+            <label for="contact-message">Message</label><textarea id="contact-message" name="message" rows="4" minlength="10" required aria-describedby="message-error"></textarea><span class="field-error" id="message-error"></span>
+            <button type="submit">Send</button>
+            <p id="form-status" role="status"></p>
+        </form>
+    </section>
+    </main>
+    <footer><p>Sean Carpenter · Penn State Enterprise Technology Integration</p><p class="no-pdf">Created with assistance from ChatGPT. <a href="AI-ACKNOWLEDGMENT.txt">AI use &amp; sources</a></p></footer>
+    </div>
+    <script src="vendor/html2pdf.bundle.min.js"></script>
+    <script src="script.js"></script>
+</body>
+
+
+
+</html>
